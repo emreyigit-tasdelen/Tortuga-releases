@@ -39,9 +39,9 @@ Finds live hosts in an IP, subnet (CIDR) or IPv6 range with response time, MAC a
 
 ![IP scan results with open ports](https://raw.githubusercontent.com/emreyigit-tasdelen/Tortuga-releases/gorseller/05-ip-tarama.png)
 
-### Opens SQLite databases and documents
+### Opens databases and documents
 
-A built-in SQLite editor: browse and edit tables, run SQL, view the structure. Markdown and text documents (runbooks, notes) open in their own tab with tables, callouts and Mermaid diagrams.
+A built-in SQL editor for SQLite, PostgreSQL, MySQL/MariaDB and SQL Server: browse and edit tables, run SQL, view the structure. Remote servers can be reached through an open SSH session. Markdown and text documents (runbooks, notes) open in their own tab with tables, callouts and Mermaid diagrams.
 
 ![SQLite table view](https://raw.githubusercontent.com/emreyigit-tasdelen/Tortuga-releases/gorseller/06-sql.png)
 
@@ -49,9 +49,12 @@ A built-in SQLite editor: browse and edit tables, run SQL, view the structure. M
 
 ### And for everyday work
 
-- Tabs and horizontal/vertical split view
+- Tabs and horizontal/vertical split view; split panes appear as sub-tabs
 - SFTP file panel
-- Port forwarding (`-L`, `-R`, `-D`) and jump host
+- Port forwarding (`-L`, `-R`, `-D`) and jump host; tunnels can be added while the session is open
+- Serial sessions reconnect by themselves when the cable is plugged back in
+- Telnet line mode (LINEMODE) for local line editing
+- Status bar with connection, detected device type, latency and logging at a glance
 - Session logging and history
 - Themes, shortcuts, low memory mode
 

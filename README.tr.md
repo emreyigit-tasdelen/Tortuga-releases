@@ -39,9 +39,9 @@ Bir IP, alt ağ (CIDR) veya IPv6 aralığındaki canlı cihazları yanıt süres
 
 ![Açık portlarıyla IP tarama sonuçları](https://raw.githubusercontent.com/emreyigit-tasdelen/Tortuga-releases/gorseller/05-ip-tarama.png)
 
-### SQLite veritabanı ve belge açar
+### Veritabanı ve belge açar
 
-Yerleşik SQLite düzenleyici: tabloları gez ve düzenle, SQL çalıştır, yapıyı gör. Markdown ve metin belgeleri (runbook, notlar) tablo, not kutusu ve Mermaid diyagramlarıyla kendi sekmesinde açılır.
+SQLite, PostgreSQL, MySQL/MariaDB ve SQL Server için yerleşik SQL düzenleyici: tabloları gez ve düzenle, SQL çalıştır, yapıyı gör. Uzak sunuculara açık bir SSH oturumu üzerinden bağlanabilirsin. Markdown ve metin belgeleri (runbook, notlar) tablo, not kutusu ve Mermaid diyagramlarıyla kendi sekmesinde açılır.
 
 ![SQLite tablo görünümü](https://raw.githubusercontent.com/emreyigit-tasdelen/Tortuga-releases/gorseller/06-sql.png)
 
@@ -49,9 +49,12 @@ Yerleşik SQLite düzenleyici: tabloları gez ve düzenle, SQL çalıştır, yap
 
 ### Ve günlük işler için
 
-- Sekmeler ve yatay/dikey bölünmüş ekran
+- Sekmeler ve yatay/dikey bölünmüş ekran; bölmeler alt sekme olarak görünür
 - SFTP dosya paneli
-- Port yönlendirme (`-L`, `-R`, `-D`) ve jump host
+- Port yönlendirme (`-L`, `-R`, `-D`) ve jump host; tüneller oturum açıkken eklenebilir
+- Seri oturum, kablo yeniden takılınca kendiliğinden bağlanır
+- Telnet satır kipi (LINEMODE) ile yerel satır düzenleme
+- Durum çubuğunda bağlantı, algılanan cihaz türü, gecikme ve log tek bakışta
 - Oturum logu ve geçmiş
 - Temalar, kısayollar, düşük bellek modu
 
