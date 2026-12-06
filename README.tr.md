@@ -5,6 +5,8 @@
 **Ağ cihazlarına bağlanmak, çıktıları okumak ve config denetlemek için tek terminal.**
 SSH, Telnet ve seri konsol aynı pencerede; komut çıktıları tablolara dönüşür, riskli ayarlar kendiliğinden işaretlenir.
 
+> Arayüz Türkçe ve İngilizce (Ayarlar → Dil). Windows ve macOS (Apple Silicon).
+
 [**⬇ Son sürümü indir**](https://github.com/emreyigit-tasdelen/Tortuga-releases/releases/latest)  ·  [Sürüm geçmişi](https://github.com/emreyigit-tasdelen/Tortuga-releases/releases)  ·  [Kurulum](#kurulum)  ·  [Güvenlik](#güncellemeler-nasıl-güvenli)
 
 ![Yan yana iki SSH oturumu ve kayıtlı oturum ağacı](https://raw.githubusercontent.com/emreyigit-tasdelen/Tortuga-releases/gorseller/02-terminal.png)
@@ -31,6 +33,20 @@ SSH (parola, özel anahtar, eski cihazlar için eski algoritmalar), Telnet, seri
 
 ![Protokol seçimi ve klasörlü kayıtlı oturumlar](https://raw.githubusercontent.com/emreyigit-tasdelen/Tortuga-releases/gorseller/01-baglanti.png)
 
+### Ağı tarar
+
+Bir IP, alt ağ (CIDR) veya IPv6 aralığındaki canlı cihazları yanıt süresi, MAC adresi, olası üretici ve DNS/NetBIOS adıyla bulur. İstersen ardından TCP port taraması yapar (hazır listeler, özel portlar ya da 1–65535). Sonuçları CSV'ye aktar veya cihaza sağ tıklayıp SSH/Telnet oturumu aç.
+
+![Açık portlarıyla IP tarama sonuçları](https://raw.githubusercontent.com/emreyigit-tasdelen/Tortuga-releases/gorseller/05-ip-tarama.png)
+
+### SQLite veritabanı ve belge açar
+
+Yerleşik SQLite düzenleyici: tabloları gez ve düzenle, SQL çalıştır, yapıyı gör. Markdown ve metin belgeleri (runbook, notlar) tablo, not kutusu ve Mermaid diyagramlarıyla kendi sekmesinde açılır.
+
+![SQLite tablo görünümü](https://raw.githubusercontent.com/emreyigit-tasdelen/Tortuga-releases/gorseller/06-sql.png)
+
+![Belge görüntüleyicide Markdown runbook](https://raw.githubusercontent.com/emreyigit-tasdelen/Tortuga-releases/gorseller/07-belge.png)
+
 ### Ve günlük işler için
 
 - Sekmeler ve yatay/dikey bölünmüş ekran
@@ -43,16 +59,28 @@ SSH (parola, özel anahtar, eski cihazlar için eski algoritmalar), Telnet, seri
 
 ## Kurulum
 
+**Windows**
+
 1. [Son sürüm](https://github.com/emreyigit-tasdelen/Tortuga-releases/releases/latest) sayfasından `Tortuga_<sürüm>_x64-setup.exe` dosyasını indir. Toplu dağıtım için `.msi` da var.
 2. Dosyayı çalıştır.
 3. "Windows kişisel bilgisayarınızı korudu" uyarısı çıkarsa **Ek bilgi → Yine de çalıştır** de. Kurulum dosyası henüz kod imzalama sertifikasıyla imzalı olmadığı için bu uyarı görünür.
+   - "Yine de çalıştır" düğmesi yoksa: dosyaya sağ tıkla → **Özellikler** → altta **Engellemeyi kaldır** → **Uygula**, sonra yeniden çalıştır.
+   - Hâlâ engelleniyorsa Windows 11'de **Akıllı Uygulama Denetimi** açıktır; imzasız uygulamaları tamamen engeller. Ayarlar → Gizlilik ve güvenlik → Windows Güvenliği → Uygulama ve tarayıcı denetimi bölümünden kapatılabilir (bir kez kapatılınca yeniden açılamaz).
+   - Doğrulamak için aşağıdaki "Dosyayı doğrulama" bölümündeki SHA-256 değerine bakabilirsin.
+
+**macOS (Apple Silicon)**
+
+1. `Tortuga_<sürüm>_aarch64.dmg` dosyasını indir, aç ve **Tortuga**'yı **Uygulamalar** klasörüne sürükle.
+2. Uygulama henüz Apple tarafından onaylanmadığı (notarize) için ilk açılış engellenir. **Sistem Ayarları → Gizlilik ve Güvenlik**'i aç, aşağı kaydır ve Tortuga mesajının yanındaki **Yine de Aç**'a tıkla. Bu yalnızca bir kez gerekir.
+   - macOS uygulamanın "hasarlı" olduğunu söylerse Terminal'de `xattr -cr /Applications/Tortuga.app` çalıştırıp yeniden aç.
 
 Sonraki sürümler uygulama içinde bildirim olarak gelir ve onayınla kurulur.
 
 | Sistem | Durum |
 |---|---|
 | Windows 10/11 (64 bit) | Hazır |
-| Linux, macOS | Henüz yayınlanmadı |
+| macOS 11+ (Apple Silicon) | Hazır |
+| macOS (Intel), Linux | Henüz yayınlanmadı |
 
 ## Dosyayı doğrulama
 
@@ -71,7 +99,3 @@ certutil -hashfile Tortuga_<sürüm>_x64-setup.exe SHA256
 ---
 
 Bu repo yalnız derlenmiş sürümleri içerir, kaynak kod burada değildir. Kurulu Tortuga güncellemeleri buradan denetler ve indirir.
-
-## Lisans
-
-Tortuga ticari kullanım dahil ücretsizdir, ancak kapalı kaynaklıdır; yeniden dağıtılamaz ve değiştirilemez. Ayrıntılar için [lisans](LICENSE) (İngilizce). © 2026 Emre Yiğit Taşdelen

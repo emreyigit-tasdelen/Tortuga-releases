@@ -7,7 +7,7 @@ SSH, Telnet and serial console in the same window. Command output turns into tab
 
 [**⬇ Download the latest version**](../../releases/latest)  ·  [Release history](../../releases)  ·  [Installation](#installation)  ·  [Security](#how-are-updates-secured)
 
-> The app's interface is currently in Turkish, as in the screenshots below. English is planned for version 1.0.4.
+> The interface is available in English and Turkish (Settings → Language). Windows and macOS (Apple Silicon).
 
 ![Two SSH sessions side by side and the saved session tree](https://raw.githubusercontent.com/emreyigit-tasdelen/Tortuga-releases/gorseller/02-terminal.png)
 
@@ -33,6 +33,20 @@ SSH (password, private key, legacy algorithms for older devices), Telnet, serial
 
 ![Protocol selection and saved sessions in folders](https://raw.githubusercontent.com/emreyigit-tasdelen/Tortuga-releases/gorseller/01-baglanti.png)
 
+### Scans the network
+
+Finds live hosts in an IP, subnet (CIDR) or IPv6 range with response time, MAC address, likely vendor and DNS/NetBIOS name. An optional TCP port scan follows (ready-made lists, custom ports or all 1–65535). Export to CSV, or right-click a host to open an SSH/Telnet session.
+
+![IP scan results with open ports](https://raw.githubusercontent.com/emreyigit-tasdelen/Tortuga-releases/gorseller/05-ip-tarama.png)
+
+### Opens SQLite databases and documents
+
+A built-in SQLite editor: browse and edit tables, run SQL, view the structure. Markdown and text documents (runbooks, notes) open in their own tab with tables, callouts and Mermaid diagrams.
+
+![SQLite table view](https://raw.githubusercontent.com/emreyigit-tasdelen/Tortuga-releases/gorseller/06-sql.png)
+
+![Markdown runbook in the document viewer](https://raw.githubusercontent.com/emreyigit-tasdelen/Tortuga-releases/gorseller/07-belge.png)
+
 ### And for everyday work
 
 - Tabs and horizontal/vertical split view
@@ -45,16 +59,28 @@ SSH (password, private key, legacy algorithms for older devices), Telnet, serial
 
 ## Installation
 
+**Windows**
+
 1. Download `Tortuga_<version>_x64-setup.exe` from the [latest release](../../releases/latest) page. An `.msi` is also available for mass deployment.
 2. Run the file.
 3. If you see the "Windows protected your PC" warning, choose **More info → Run anyway**. The warning appears because the installer isn't signed with a code signing certificate yet.
+   - No **Run anyway** button? Right-click the file → **Properties** → check **Unblock** at the bottom → **Apply**, then run it again.
+   - Still blocked? On Windows 11, **Smart App Control** is on; it blocks unsigned apps completely. It can be turned off under Settings → Privacy & security → Windows Security → App & browser control (once off, it cannot be turned back on).
+   - To verify the download, compare its SHA-256 with the value in "Verifying the file" below.
+
+**macOS (Apple Silicon)**
+
+1. Download `Tortuga_<version>_aarch64.dmg`, open it and drag **Tortuga** into **Applications**.
+2. The app isn't notarized by Apple yet, so the first launch is blocked. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to the Tortuga message. This is needed only once.
+   - If macOS says the app "is damaged", run `xattr -cr /Applications/Tortuga.app` in Terminal and open it again.
 
 Later versions arrive as in-app notifications and are installed with your approval.
 
 | System | Status |
 |---|---|
 | Windows 10/11 (64-bit) | Available |
-| Linux, macOS | Not released yet |
+| macOS 11+ (Apple Silicon) | Available |
+| macOS (Intel), Linux | Not released yet |
 
 ## Verifying the file
 
@@ -73,7 +99,3 @@ certutil -hashfile Tortuga_<version>_x64-setup.exe SHA256
 ---
 
 This repository contains compiled releases only; the source code isn't here. Installed copies of Tortuga check for and download updates from here.
-
-## License
-
-Tortuga is free to use, including commercially, but it is closed source and may not be redistributed or modified. See the [license](LICENSE). © 2026 Emre Yiğit Taşdelen
