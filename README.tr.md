@@ -96,6 +96,13 @@ certutil -hashfile Tortuga_<sürüm>_x64-setup.exe SHA256
 - Tortuga indirdiği paketi kurmadan önce imzayı, uygulamanın içine gömülü açık anahtarla doğrular. İmza tutmazsa, paket başka bir sürüme aitse ya da daha eski bir sürümse kurulmaz.
 - Güncelleme her zaman kullanıcının onayıyla kurulur.
 
+## Projeye destek
+
+Tortuga işine yarıyorsa geliştirilmesine destek olabilirsin:
+
+* [GitHub Sponsors](https://github.com/sponsors/emreyigit-tasdelen)
+* [Buy Me a Coffee](https://buymeacoffee.com/emreyigit.tasdelen)
+
 ---
 
 Bu repo yalnız derlenmiş sürümleri içerir, kaynak kod burada değildir. Kurulu Tortuga güncellemeleri buradan denetler ve indirir.

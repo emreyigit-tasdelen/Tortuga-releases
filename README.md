@@ -96,6 +96,13 @@ certutil -hashfile Tortuga_<version>_x64-setup.exe SHA256
 - Before installing a downloaded package, Tortuga verifies its signature with the public key embedded in the app. A package isn't installed if the signature doesn't match, if it belongs to a different version, or if it's an older version.
 - Updates are always installed with the user's approval.
 
+## Support the project
+
+If Tortuga is useful to you, you can support its development:
+
+* [GitHub Sponsors](https://github.com/sponsors/emreyigit-tasdelen)
+* [Buy Me a Coffee](https://buymeacoffee.com/emreyigit.tasdelen)
+
 ---
 
 This repository contains compiled releases only; the source code isn't here. Installed copies of Tortuga check for and download updates from here.
