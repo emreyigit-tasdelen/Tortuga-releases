@@ -54,7 +54,8 @@ SQLite, PostgreSQL, MySQL/MariaDB ve SQL Server için yerleşik SQL düzenleyici
 - Port yönlendirme (`-L`, `-R`, `-D`) ve jump host; tüneller oturum açıkken eklenebilir
 - Seri oturum, kablo yeniden takılınca kendiliğinden bağlanır
 - Telnet satır kipi (LINEMODE) ile yerel satır düzenleme
-- Durum çubuğunda bağlantı, algılanan cihaz türü, gecikme ve log tek bakışta
+- Durum çubuğunda bağlantı, algılanan cihaz türü, gecikme ve log tek bakışta; ayrıca Tortuga'nın kendi CPU ve bellek kullanımı
+- Kenar çubuğunda her açık SSH ve Telnet oturumunun gecikmesi (ms)
 - Oturum logu ve geçmiş
 - Temalar, kısayollar, düşük bellek modu
 
@@ -73,7 +74,7 @@ SQLite, PostgreSQL, MySQL/MariaDB ve SQL Server için yerleşik SQL düzenleyici
 
 **macOS (Apple Silicon)**
 
-1. `Tortuga_<sürüm>_aarch64.dmg` dosyasını indir, aç ve **Tortuga**'yı **Uygulamalar** klasörüne sürükle.
+1. `Tortuga_<sürüm>_aarch64.dmg` dosyasını [1.1.0 sürümünden](https://github.com/emreyigit-tasdelen/Tortuga-releases/releases/tag/v1.1.0) indir (1.1.1 yalnız Windows için), aç ve **Tortuga**'yı **Uygulamalar** klasörüne sürükle.
 2. Uygulama henüz Apple tarafından onaylanmadığı (notarize) için ilk açılış engellenir. **Sistem Ayarları → Gizlilik ve Güvenlik**'i aç, aşağı kaydır ve Tortuga mesajının yanındaki **Yine de Aç**'a tıkla. Bu yalnızca bir kez gerekir.
    - macOS uygulamanın "hasarlı" olduğunu söylerse Terminal'de `xattr -cr /Applications/Tortuga.app` çalıştırıp yeniden aç.
 
@@ -81,8 +82,8 @@ Sonraki sürümler uygulama içinde bildirim olarak gelir ve onayınla kurulur.
 
 | Sistem | Durum |
 |---|---|
-| Windows 10/11 (64 bit) | Hazır |
-| macOS 11+ (Apple Silicon) | Hazır |
+| Windows 10/11 (64 bit) | Hazır (Windows 7, 8 ve 8.1 desteklenmez) |
+| macOS 11+ (Apple Silicon) | Hazır (1.1.0) |
 | macOS (Intel), Linux | Henüz yayınlanmadı |
 
 ## Dosyayı doğrulama
