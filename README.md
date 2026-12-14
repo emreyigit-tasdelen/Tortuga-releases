@@ -74,7 +74,7 @@ A built-in SQL editor for SQLite, PostgreSQL, MySQL/MariaDB and SQL Server: brow
 
 **macOS (Apple Silicon)**
 
-1. Download `Tortuga_<version>_aarch64.dmg` from the [1.1.0 release](../../releases/tag/v1.1.0) (1.1.1 is Windows-only), open it and drag **Tortuga** into **Applications**.
+1. Download `Tortuga_<version>_aarch64.dmg`, open it and drag **Tortuga** into **Applications**.
 2. The app isn't notarized by Apple yet, so the first launch is blocked. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to the Tortuga message. This is needed only once.
    - If macOS says the app "is damaged", run `xattr -cr /Applications/Tortuga.app` in Terminal and open it again.
 
@@ -83,7 +83,7 @@ Later versions arrive as in-app notifications and are installed with your approv
 | System | Status |
 |---|---|
 | Windows 10/11 (64-bit) | Available (Windows 7, 8 and 8.1 are not supported) |
-| macOS 11+ (Apple Silicon) | Available (1.1.0) |
+| macOS 11+ (Apple Silicon) | Available |
 | macOS (Intel), Linux | Not released yet |
 
 ## Verifying the file
